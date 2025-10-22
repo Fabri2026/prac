@@ -1,0 +1,221 @@
+@import url(global.css);
+body {
+  background-color: rgb(18, 18, 67);
+  color: white;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+header {
+    background-color: rgb(18, 18, 67);
+    width: 100%;
+    height: 60px;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header nav h1 {
+    color: white;
+    margin: 0;
+    font-size: 1.5em;
+}
+
+header nav div a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 1em;
+}
+
+h1 a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+div{
+    display: flex;
+    gap: 10px;
+}
+div a{
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+}
+
+.perfil{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.perfil img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.perfil span{
+    font-weight: 500;
+}
+
+
+.cuerpo{
+    text-align: center;
+    padding: 40px 20px;
+    background-color: rgb(18, 18, 67);
+    color: white;
+}
+
+.cuerpo p{
+    font-size: 1.2em;
+    color: #555;
+}
+
+.Dan {
+    background-color: rgb(18, 18, 67);
+    color: white;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.Dan .bus input {
+    width: 800px;
+    max-width: 95%;
+    padding: 15px 20px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1.1em;
+}
+
+.Dan .otros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.Dan .otros select {
+    width: 180px;
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1em;
+}
+
+
+@media (max-width: 800px){
+    .Dan .otros select {
+        width: 45%;
+    }
+}
+
+@media (max-width: 500px){
+    .Dan .bus input, .Dan .otros select {
+        width: 95%;
+    }
+}
+
+
+.caja{
+    max-width: 1000px;
+    margin: 0 auto 50px auto;
+    padding: 40px 20px; 
+    background-color: rgb(18, 18, 67);
+    border-radius: 10px;
+}
+
+.caja h2 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 25px;
+    color: #fff;
+}
+
+.job {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+}
+.Hel:nth-child(1) { order: 1; }
+.Hel:nth-child(2) { order: 2; }
+.Hel:nth-child(3) { order: 3; }
+.Hel:nth-child(4) { order: 4; }
+
+.Hel {
+  display: grid;
+  grid-template-columns: 1fr auto; 
+  align-items: center;
+  background-color: rgb(18, 18, 67);
+  border: 1px solid white;
+  padding: 20px;
+  gap: 10px 20px;
+  border-radius: 8px;
+}
+
+.Hel .inf {
+    font-weight: bold;
+    color: #555;
+    margin: 0;
+}
+
+.Hel h3, .Hel p {
+  grid-column: 1 / 2;
+  margin: 0;
+  color: white;
+}
+
+.Hel button {
+  grid-column: 2 / 3;
+  grid-row: 1 / span 3;
+  align-self: center;
+  height: 40px;
+  padding: 0 20px;
+  background-color: #007BFF;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Hel button:hover {
+  background-color: #0056b3;
+}
+
+.paginas {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.paginas a {
+    color: white;
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: white;
+    color: rgb(18, 18, 67);
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.paginas a:hover {
+    background-color: rgb(6, 137, 231);
+}
+
+.paginas a.active {
+    background-color: #007BFF;
+    color: white;
+    font-weight: bold;
+}

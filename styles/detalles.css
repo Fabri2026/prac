@@ -1,0 +1,202 @@
+@import url(global.css);
+
+html, body {
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(18, 18, 67);
+    color: white;
+}
+
+header {
+    background-color: rgb(18, 18, 67);
+    width: 100%;
+}
+
+header nav a{
+    color: white; 
+    text-decoration: none;
+    font-size: 1em; 
+}
+
+nav .cont {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    height: 60px;
+}
+.ruta .categoria {
+    color: #555;
+}
+
+.ruta .titulo {
+    color: white;
+}
+
+
+.logo a{
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: none;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+}
+
+.links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.perfil{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.perfil img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.perfil span{
+    font-weight: 500;
+}
+
+.header .cont, .sección {
+    max-width: 1000px;
+    margin: 0 auto ;
+    padding: 40px 90px;
+    color: white;
+}
+
+.header {
+    background-color: rgb(18, 18, 67);
+}
+
+.sección {
+    background-color: rgb(18, 18, 67);
+}
+
+.header .cont {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 80px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.header .left {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.header .right {
+    display: flex;
+    align-items: center;
+}
+
+.apply {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+}
+
+.apply:hover {
+    background-color: #0056b3;
+}
+
+.responsabilidades {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 20px;
+}
+
+.responsabilidades li {
+    position: relative;
+    margin-bottom: 15px;
+    padding-left: 35px;
+    color: white;
+}
+
+.responsabilidades li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid #bbb;
+    border-radius: 50%;
+    color: #bbb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75em;
+    font-weight: 600;
+}
+
+.requi {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 20px;
+}
+
+.requi li {
+    position: relative;
+    margin-bottom: 15px;
+    padding-left: 35px;
+    color: white;
+}
+
+.requi li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid #bbb;
+    border-radius: 50%;
+    color: #bbb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75em;
+    font-weight: 600;
+}
+
+.apply-bottom {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 20px;      /* espacio sobre el contenido anterior */
+    display: block;  /* no ocupa todo el ancho */
+    transition: 0.3s;
+    margin-left: auto;
+    width: fit-content;
+    transition: 0.3s;
+}
+
+.apply-bottom:hover {
+    background-color: #0056b3;
+}
+
+

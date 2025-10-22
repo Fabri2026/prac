@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevJobs</title>
+    <link rel="stylesheet" href="styles/empleos.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1><a href="index.html">DevJobs</a></h1>
+            <div>
+                <a href="#">Buscar</a>
+                <a href="#">Empresas</a>
+                <a href="#">Empleos</a>
+                <a href="#">Salarios</a>
+            </div>
+            <div class="perfil">
+                <img src="per.jpeg" alt="foto">
+                <span>Fabricio Jarandilla</span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="cuerpo">
+        <h1>Encuentra tu próximo trabajo</h1>
+        <p>Explora miles de oportunidades en el sector tecnológico.</p>
+    </section>
+
+    <section class="Dan">
+        <div class="bus">
+            <input type="text" id="bus" placeholder="Buscar empleo...">
+        </div>
+        <div class="otros">
+            <select>
+                <option value="">Tecnología</option>
+                    <option>Ciencia de datos</option>
+                    <option>Inteligencia artificial</option>
+                    <option>Ingieneria en sistemas</option>
+                    <option>Seguridad de información</option>
+                    <option>Ciencias de la Computación</option>
+                    <option>Redes y TIC</option>
+            </select>
+            <select>
+                <option value="">Ubicación</option>
+                    <option>La Paz</option>
+                    <option>Santa Cruz</option>
+                    <option>Oruro</option>
+                    <option>Potosí</option>
+                    <option>Tarija</option>
+                    <option>Chuquisaca</option>
+                    <option>Pando</option>
+                    <option>Cochabamba</option>
+                    <option>Beni</option>
+            </select>
+            <select>
+                <option value="">Tipo de contrato</option>
+                    <option>Tiempo completo</option>
+                    <option>Medio tiempo</option>
+                    <option>Temporal</option>
+                    <option>Pasantias</option>
+                    <option>Tiempo indefinido</option>
+            </select>
+            <select>
+                <option value="">Nivel de experiencia</option>
+                    <option>Ninguna</option>
+                    <option>Junior</option>
+                    <option>Medio</option>
+                    <option>Avanzado</option>
+            </select>
+        </div>
+    </section>
+
+    <section class="caja">
+        <h2>Resultados de la busqueda</h2>
+        <a href="detalle-empleo.html"></a>
+        <div class="job">
+            <div class="Hel">
+                <h3>Ingeniero de Software</h3>
+                <p class="inf">Tech Solutions Inc. | La Paz</p>
+                <p>Buscamos un ingeniero de software en desarrollo web y conocimientos en JavaScript, React y Node.js. El candidato ideal debe ser capaz de trabajar en equipo y tener buenas habilidades de comunicación.</p>
+                <button><a href="detalle-empleo.html">Aplicar</a></button>
+            </div>
+            <div class="Hel">
+                <h3>Analisis de Datos</h3>
+                <p class="inf">Data Drive Co. | Santa Cruz</p>
+                <p>Estamos buscando un analista de datos con experiencia en el manejo de grandes conjuntos de datos y herramientas de visualización. Se requiere conocimiento en SQL, Python y R.</p>
+                <button>Aplicar</button>
+            </div>
+            <div class="Hel">
+                <h3>Desarrollador de Aplicaciones Móviles</h3>
+                <p class="inf">Mobile Apps Ltd | Potosí</p>
+                <p>Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y/o Android. El candidato debe tener conocimientos en Swift, Kotlin y el desarrollo de interfaces de usuario.</p>
+                <button>Aplicar</button>
+            </div>
+            <div class="Hel">
+                <h3>Ingeniero de DevOps</h3>
+                <p class="inf">Cloud Services SA | Cochabamba</p>
+                <p>Estamos buscando un ingeniero de DevOps con experiencia en la gestión de infraestructuras en la nube, automatización de procesos y herramientas de integración continua. Se requiere conocimiento en AWS, Azure o GCP.</p>
+                <button>Aplicar</button>
+            </div>
+        </div>
+    <section>
+        <div class="paginas">
+            <a href="#" class="prev">&lt;</a>
+            <a href="#" class=" page active">1</a>
+            <a href="#" class="page">2</a>
+            <a href="#" class="page">3</a>
+            <a href="#" class="page">4</a>
+            <a href="#" class="page">5</a>
+            <a href="#" class="next">&gt;</a>
+        </div>
+    </section>
+
+    <script>
+        const input = document.getElementById("bus");
+        input.addEventListener("keydown", function(event) {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                const texto = input.value.trim();
+
+                if (texto) {
+                    // 🔽 redirige a otra página
+                    window.location.href = "detalle-empleo.html";
+                } else {
+                    alert("Por favor, ingresa algo para buscar.");
+                }
+            }
+        });
+    </script>
+</body>
+</html>
